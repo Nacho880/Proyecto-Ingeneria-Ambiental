@@ -2,7 +2,11 @@
 
 Sistema de dashboard industrial para monitoreo ambiental y de calidad del proceso de lixiviación de níquel para producción de sulfato de níquel grado batería.
 
-![Dashboard Preview](https://via.placeholder.com/800x400/0a1929/4caf50?text=NiSO₄+Dashboard)
+Proyecto de la asignatura **Ingeniería Ambiental** de Ingeniería Civil en Computación, mención Informática, en la Universidad Tecnológica Metropolitana (UTEM), segundo semestre de 2025. Considera la normativa ambiental chilena (DS 90, DS 148, DS 28 y RETC).
+
+🔗 **Demo en vivo:** https://proyecto-ingeneria-ambiental.vercel.app/
+
+![Dashboard principal de NiSO₄](docs/img/dashboard.png)
 
 ## 🚀 Características
 
